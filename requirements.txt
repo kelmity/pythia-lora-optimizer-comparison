@@ -1,0 +1,14 @@
+accelerate
+datasets
+evaluate
+ipython
+ipywidgets
+jupyter
+matplotlib
+numpy
+pandas
+peft
+scikit-learn
+torch
+tqdm
+transformers
